@@ -167,3 +167,7 @@ approvals, concurrent consumers, ...). Do not weaken or delete one to make a bui
 The demo credentials in `docker-compose.yml`, `docker/initdb/` and `.env.example` are for local
 development only. Never commit `.env` or real credentials. Report vulnerabilities privately; see
 [SECURITY.md](SECURITY.md).
+
+## Author
+
+Built by [Abdul Rehman](https://portfolio-abdul-rehman.netlify.app), AI engineer and full-stack developer.
